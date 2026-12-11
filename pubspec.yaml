@@ -1,0 +1,39 @@
+name: quickprice
+description: "Market Scale & Quick Price Calculator (แอปคำนวณราคาน้ำหนักร้านค้าและเงินทอน) - offline-first weight-price and change calculator for market merchants."
+publish_to: 'none'
+
+# versionName+versionCode. Bump the build number (+N) for every Play upload.
+# Keep AppInfo.version in lib/core/constants/app_info.dart in sync.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+# App icon. Source art is drawn by scripts/generate_icon.ps1.
+# Regenerate launcher icons with:  dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 24
+  adaptive_icon_background: "#10B981"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/icon_monochrome.png"
+  # The foreground art is already drawn inside the adaptive safe zone.
+  adaptive_icon_foreground_inset: 0

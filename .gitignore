@@ -1,0 +1,36 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+.vscode/
+.metadata
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle/wrapper/gradle-wrapper.jar
+android/app/debug
+android/app/profile
+android/app/release
+*.hprof
+
+# Release signing - NEVER commit these
+android/key.properties
+*.jks
+*.keystore
+
+# Obfuscation symbol maps (keep them safe, but out of git)
+build/symbols/
+
+# OS
+.DS_Store
+Thumbs.db
